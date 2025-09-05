@@ -1,0 +1,11 @@
+{
+  "title": "Plataforma Café Cata",
+  "welcome": "¡Bienvenido! Usa esta app para gestionar catas y ver reportes.",
+  "backendStatus": "Estado del backend",
+  "continue": "Continuar al Panel",
+  "status": {
+    "checking": "Verificando backend...",
+    "ok": "Backend OK",
+    "error": "No se pudo conectar al backend"
+  }
+}

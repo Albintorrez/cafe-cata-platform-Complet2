@@ -1,0 +1,11 @@
+{
+  "title": "Plataforma Café Cata",
+  "welcome": "Bem-vindo! Use este app para gerenciar cuppings e ver relatórios.",
+  "backendStatus": "Estado do backend",
+  "continue": "Continuar para o Painel",
+  "status": {
+    "checking": "Verificando backend...",
+    "ok": "Backend OK",
+    "error": "Não foi possível conectar ao backend"
+  }
+}
